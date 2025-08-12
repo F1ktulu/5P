@@ -1,0 +1,4 @@
+package com.cincop.data
+import androidx.room.Database; import androidx.room.RoomDatabase
+@Database(version=1, entities=[Property::class, Lease::class, Payment::class, RentChange::class, Event::class, Task::class, Expense::class, InventoryItem::class, Contact::class, Tenant::class, Document::class])
+abstract class AppDb: RoomDatabase(){ abstract fun propertyDao(): PropertyDao; abstract fun leaseDao(): LeaseDao; abstract fun paymentDao(): PaymentDao; abstract fun rentChangeDao(): RentChangeDao; abstract fun eventDao(): EventDao; abstract fun taskDao(): TaskDao; abstract fun expenseDao(): ExpenseDao; abstract fun inventoryDao(): InventoryDao; abstract fun contactDao(): ContactDao; abstract fun tenantDao(): TenantDao; abstract fun documentDao(): DocumentDao }
